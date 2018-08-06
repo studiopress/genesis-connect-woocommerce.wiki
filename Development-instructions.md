@@ -20,12 +20,13 @@ Grunt provides an easy way to automate tasks, and in this repository, there are 
 
 ## default
 
-Running `grun` with no argument will trigger the `default` tasks, which at this moment are:
+Running `grunt` with no argument will trigger the `default` tasks, which at this moment are:
 - Check the WordPress code standards (PHPCS).
 
 ## build
 
 By running `grunt build`, it will start the `build` tasks, which includes:
+- Checks 'tested up to' header;
 - Check the WordPress code standards (PHPCS);
 - Replace the version number in the main plugin file based on `version` inside the file `package.json`;
 - Build a zip file excluding the development files and directories:
@@ -33,4 +34,3 @@ By running `grunt build`, it will start the `build` tasks, which includes:
     - `vendor/`;
     - `package.json`;
     - `package-lock.json`.
-- Version replacement
