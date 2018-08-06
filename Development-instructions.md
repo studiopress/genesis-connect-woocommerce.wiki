@@ -34,3 +34,4 @@ By running `grunt build`, it will start the `build` tasks, which includes:
     - `vendor/`;
     - `package.json`;
     - `package-lock.json`.
+- The build process also renames the file README.md to readme.txt, allowing us to keep the README.md (which is more acceptable by GitHub).
