@@ -25,6 +25,8 @@ Running `grunt` with no argument will trigger the `default` tasks, which at this
 
 ## build
 
+*IMPORTANT: Before running grunt build, check that the 'version' line in package.json contains the new version number you'd like to release.*
+
 By running `grunt build`, it will start the `build` tasks, which includes:
 - Checks 'tested up to' header;
 - Check the WordPress code standards (PHPCS);
